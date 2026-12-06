@@ -1,10 +1,8 @@
-<div align="center">
 Pedro Henryque
 Software Engineering Student | Java Backend Developer
 `Java` · `Spring Boot` · `REST APIs` · `PostgreSQL`
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-</div>
 About me
 I'm a Software Engineering student from Rio de Janeiro, Brazil, focused on backend development with Java. My military background has shaped my discipline, teamwork and sense of responsibility.
 Building practical software projects and strengthening my backend fundamentals.
@@ -34,10 +32,6 @@ Spring Boot — REST API development and persistence
 PostgreSQL — relational databases and SQL
 Software architecture, testing and security fundamentals
 GitHub activity
-<div align="center">
 ![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Henryqze&theme=github-dark&hide_border=true)
-</div>
 ---
-<div align="center">
 Discipline. Consistency. Continuous improvement.
-</div>
